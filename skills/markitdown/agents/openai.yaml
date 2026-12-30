@@ -1,0 +1,4 @@
+interface:
+  display_name: "文件转 Markdown · MarkItDown"
+  short_description: "把 PDF、Word、PPT 和 Excel 转成可检索的 Markdown 文本"
+  default_prompt: "请用 $markitdown 将这批课件转成 Markdown，保留标题和表格并检查缺字。"
